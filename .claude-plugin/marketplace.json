@@ -1,0 +1,7 @@
+{
+  "name": "fed",
+  "owner": { "name": "Fed" },
+  "plugins": [
+    { "name": "fed-core", "source": "./plugins/fed-core", "description": "Базовый конфиг Феда: скиллы и агенты" }
+  ]
+}
